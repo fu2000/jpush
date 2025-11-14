@@ -1,0 +1,21 @@
+{
+    "name": "fu2000/jpush",
+    "description": "极光推送集成",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Fu2000\\Jpush\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "慕寒666",
+            "email": "484370759@qq.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.2",
+        "jpush/jpush": "^3.7"
+    }
+}

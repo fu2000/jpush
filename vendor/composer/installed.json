@@ -1,0 +1,50 @@
+{
+    "packages": [
+        {
+            "name": "jpush/jpush",
+            "version": "v3.7.0",
+            "version_normalized": "3.7.0.0",
+            "dist": {
+                "type": "zip",
+                "url": "https://mirrors.cloud.tencent.com/repository/composer/jpush/jpush/v3.7.0/jpush-jpush-v3.7.0.zip",
+                "reference": "d3a9697082171b5320d7839942e71e8a612ff989",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "php": ">=5.3.3"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "*"
+            },
+            "time": "2024-06-17T10:36:55+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "JPush\\": "src/JPush/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "JPush",
+                    "email": "support@jpush.cn",
+                    "homepage": "https://www.jpush.cn/",
+                    "role": "Developer"
+                }
+            ],
+            "description": "JPush API PHP Client",
+            "homepage": "https://github.com/jpush/jpush-api-php-client",
+            "support": {
+                "issues": "https://github.com/jpush/jpush-api-php-client/issues",
+                "source": "https://github.com/jpush/jpush-api-php-client/tree/v3.7.0"
+            },
+            "install-path": "../jpush/jpush"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}
