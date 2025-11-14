@@ -1,0 +1,11 @@
+{
+    "name": "administrator/ceshi",
+    "type": "n",
+    "authors": [
+        {
+            "name": "淘我的小宝",
+            "email": "2960723351@qq.com"
+        }
+    ],
+    "require": {}
+}
